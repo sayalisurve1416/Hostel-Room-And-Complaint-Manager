@@ -107,3 +107,4 @@ The following branch naming convention will be followed:
 ### Conclusion
 
 Issue dependencies, the MVP milestone and branch naming conventions have been reviewed and documented.
+- Branch naming guide prepared and documented for consistent Git collaboration.
