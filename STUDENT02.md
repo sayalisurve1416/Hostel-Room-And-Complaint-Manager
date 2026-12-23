@@ -88,3 +88,51 @@ Candidate classes and the main workflow have been identified.
 ## Conclusion
 
 Business rules have been identified for the project.
+
+# Day 03 – Use Cases and Scope
+
+### Task: Describe Valid and Invalid Flows for the Primary Operation
+
+**Primary Operation:** Student Room Allocation
+
+### 1. Valid Flow
+
+1. Admin logs into the system.
+2. Admin selects a registered student.
+3. System checks the student details.
+4. Admin selects an available room.
+5. System checks room capacity.
+6. System verifies that the student does not already have an active room allocation.
+7. Admin confirms the allocation.
+8. System saves the allocation details.
+9. Room occupancy is updated.
+10. System displays a successful allocation message.
+
+### 2. Invalid Flows
+
+**Case 1: Student Not Found**
+- Admin enters an invalid student ID.
+- System cannot find the student.
+- System displays "Student not found."
+- Allocation is not performed.
+
+**Case 2: Room Not Available**
+- Admin selects a full or unavailable room.
+- System checks room availability.
+- System displays "Room is not available."
+- Allocation is not performed.
+
+**Case 3: Duplicate Allocation**
+- Admin selects a student who already has an active room.
+- System detects the existing allocation.
+- System displays "Student already has an active room allocation."
+- Duplicate allocation is prevented.
+
+**Case 4: Invalid Student Details**
+- Required student information is missing.
+- System displays a validation message.
+- Admin must correct the information.
+
+### Conclusion
+
+Valid and invalid flows for the student room allocation operation have been identified.
