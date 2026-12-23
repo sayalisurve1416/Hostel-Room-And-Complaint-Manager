@@ -1,4 +1,4 @@
-Day 01
+# Day 01
 
 ## 1. Problem Statement
 
@@ -12,7 +12,7 @@ The goal is to develop a web-based Hostel Room and Complaint Manager using Pytho
 
 
 
-Day 02
+# Day 02
 
 ## Task: Write User Stories
 
