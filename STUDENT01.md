@@ -32,7 +32,7 @@ The goal is to develop a web-based Hostel Room and Complaint Manager using Pytho
 
 The user stories for the project have been prepared.
 
-## Day 03 – Use Cases and Scope
+# Day 03 – Use Cases and Scope
 
 ### Task: Write the End-to-End Use Case
 
