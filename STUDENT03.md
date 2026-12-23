@@ -98,3 +98,92 @@ Data fields and their required and unique properties have been identified.
 ## Conclusion
 
 The data dictionary defines the fields, data types and descriptions required for the database.
+
+# Day 03 – Use Cases and Scope
+
+### Task: Draw Entity Relationships and Identify Foreign Keys and Uniqueness Constraints
+
+### 1. Entities
+
+The following entities are identified:
+
+1. Student
+2. Room
+3. Allocation
+4. Complaint
+
+### 2. Entity Relationship Diagram
+
+```mermaid
+erDiagram
+    STUDENT ||--o{ ALLOCATION : has
+    ROOM ||--o{ ALLOCATION : assigned
+    STUDENT ||--o{ COMPLAINT : registers
+
+    STUDENT {
+        int student_id PK
+        string name
+        string email UK
+        string phone
+        string course
+        string address
+    }
+
+    ROOM {
+        int room_id PK
+        string room_number UK
+        int capacity
+        int occupied
+        string status
+    }
+
+    ALLOCATION {
+        int allocation_id PK
+        int student_id FK
+        int room_id FK
+        date allocation_date
+        date release_date
+        string status
+    }
+
+    COMPLAINT {
+        int complaint_id PK
+        int student_id FK
+        string description
+        date complaint_date
+        string status
+    }
+```
+
+### 3. Foreign Keys
+
+| Table | Foreign Key | References |
+|---|---|---|
+| Allocations | student_id | Students(student_id) |
+| Allocations | room_id | Rooms(room_id) |
+| Complaints | student_id | Students(student_id) |
+
+### 4. Uniqueness Constraints
+
+| Entity | Field | Constraint |
+|---|---|---|
+| Students | student_id | Primary Key, Unique |
+| Students | email | Unique |
+| Rooms | room_id | Primary Key, Unique |
+| Rooms | room_number | Unique |
+| Allocations | allocation_id | Primary Key, Unique |
+| Complaints | complaint_id | Primary Key, Unique |
+
+### 5. Relationship Explanation
+
+- One student can have multiple allocation records over time.
+- One room can have multiple allocation records over time.
+- One student can register multiple complaints.
+- Each allocation belongs to one student and one room.
+- Each complaint belongs to one student.
+
+**Additional Constraint:** A student must not have more than one active allocation at a time.
+
+### Conclusion
+
+Entity relationships, foreign keys and uniqueness constraints have been identified for the project database.
