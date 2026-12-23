@@ -86,3 +86,48 @@ The development environment has been checked and the available tools have been r
 ## Conclusion
 
 Setup and operational requirements have been identified for the project.
+
+# Day 03 – Use Cases and Scope
+
+### Task: Confirm Approved Linux Environment and Cloud or Lab Fallback with Faculty
+
+### 1. Current Environment Status
+
+| Software / Environment | Status |
+|---|---|
+| Python 3.10.11 | Installed |
+| Git | Installed |
+| Visual Studio Code | Available |
+| WSL | Not Installed |
+
+### 2. Confirmation Required from Faculty
+
+The following details need to be confirmed:
+
+1. Which Linux environment is approved for the project?
+2. Is WSL required or can another Linux environment be used?
+3. Is a cloud-based Linux environment allowed?
+4. Is a college computer lab available as a fallback?
+5. What should be used if the local Linux environment is unavailable?
+
+### 3. Message to Faculty
+
+Respected Sir/Madam,
+
+We are working on the Hostel Room and Complaint Manager project. We would like to confirm the approved Linux environment for development.
+
+Currently, Python, Git and Visual Studio Code are available on our system, but WSL is not installed.
+
+Could you please confirm whether WSL or another Linux environment is required? Also, please let us know whether a cloud-based environment or college computer lab can be used as a fallback.
+
+Thank you.
+
+### 4. Confirmation Status
+
+- Approved Linux environment: Pending faculty confirmation.
+- Cloud environment fallback: Pending faculty confirmation.
+- College lab fallback: Pending faculty confirmation.
+
+### Conclusion
+
+The available development environment has been checked. Confirmation regarding the approved Linux environment and fallback options is required from faculty.
