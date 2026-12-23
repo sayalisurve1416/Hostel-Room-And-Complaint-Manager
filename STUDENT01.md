@@ -10,6 +10,8 @@ To solve this problem, we propose a web-based Hostel Room and Complaint Manager.
 
 The goal is to develop a web-based Hostel Room and Complaint Manager using Python Flask, SQLite, HTML, CSS and JavaScript.
 
+
+
 Day 02
 
 ## Task: Write User Stories
