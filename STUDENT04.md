@@ -1,4 +1,4 @@
-Day 01
+# Day 01
 
 ## Task: GitHub Repository Setup and Team Collaboration
 
@@ -27,7 +27,7 @@ Created and maintained a CONTRIBUTIONS.md file to record team members' contribut
 The GitHub repository and collaboration environment were successfully set up for the Hostel Room and Complaint Manager project.
 
 
-Day 02
+# Day 02
 
 ## Task: Convert User Stories into Prioritized GitHub Issues
 
